@@ -1,0 +1,13 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Lightit\Fifty410\Patients\Domain\DataTransferObjects;
+
+final readonly class UpdateDocumentDTO
+{
+    public function __construct(
+        public string $displayName,
+    ) {
+    }
+}
